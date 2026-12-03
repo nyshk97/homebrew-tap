@@ -1,6 +1,6 @@
 cask "station" do
-  version "1.3.0"
-  sha256 "01131605190d1420f813b051cdf6ff3e0172721363907069fffc3fef50ce7c3d"
+  version "1.3.1"
+  sha256 "d507a36854f0ed52be585960d0f2360126da8e8b5fbb70eb11ea36cc9c490979"
 
   url "https://github.com/nyshk97/station-releases/releases/download/v#{version}/Station-#{version}-arm64.dmg"
   name "Station"
