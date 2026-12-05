@@ -1,6 +1,6 @@
 cask "memode" do
-  version "1.1.1"
-  sha256 "af19051cdd0ed8e454348d596aba01ad944149e017a009f86368f54dd5b2797e"
+  version "1.2.0"
+  sha256 "d4b0ad6ac09e71196edd73fd86a7740a2770e547452d92117f1e620b2cdc2ad9"
 
   url "https://github.com/nyshk97/memode-releases/releases/download/v#{version}/Memode-#{version}.zip"
   name "Memode"
