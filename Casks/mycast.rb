@@ -1,6 +1,6 @@
 cask "mycast" do
-  version "0.2.0"
-  sha256 "f48d4ef975c061e65e00d04f16d894a960972b83bfb157d6a894a86d85f22d27"
+  version "0.3.0"
+  sha256 "13ea45c0275d8ddffe2aa685d7077f34ffbdbea92f3b9963c54d83a6deb4afbb"
 
   url "https://github.com/nyshk97/mycast/releases/download/v#{version}/mycast-#{version}.zip"
   name "mycast"
