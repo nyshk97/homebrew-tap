@@ -1,6 +1,6 @@
 cask "fily" do
-  version "0.3.2"
-  sha256 "41443366e2a6436a5897345d7dd56f581f91d4e011bf12489646c5547fadb211"
+  version "0.4.0"
+  sha256 "dc75ccf405fda90214f785d400ad992375988fccc3c7465fb0d83dec28e72e0e"
 
   url "https://github.com/nyshk97/fily/releases/download/v#{version}/fily-#{version}.zip"
   name "Fily"
