@@ -4,7 +4,7 @@ cask "fily" do
 
   url "https://github.com/nyshk97/fily/releases/download/v#{version}/fily-#{version}.zip"
   name "Fily"
-  desc "Personal launcher: app launcher, clipboard history and emoji picker"
+  desc "File finder panel: browse recent files, search by name and drag them out without leaving full screen"
   homepage "https://github.com/nyshk97/fily"
 
   auto_updates true
