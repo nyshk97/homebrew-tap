@@ -1,6 +1,6 @@
 cask "calpop" do
-  version "0.1.1"
-  sha256 "a10b84a4d943e6d6f63bad0698f074b8da3d4b8ef782500ffeba359c622ddb1d"
+  version "0.2.0"
+  sha256 "ebd41853567d7754cfc584d744821cb40281dbe55b9cdc5f41b2045e8182f17d"
 
   url "https://github.com/nyshk97/calpop-releases/releases/download/v#{version}/calpop-#{version}.zip"
   name "calpop"
