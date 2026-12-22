@@ -1,6 +1,6 @@
 cask "todo-mac" do
-  version "1.20.1"
-  sha256 "fe7f229eb37c6341434afff2d57dea809072ac8be6d9a6ae214a77a33ca1d0a8"
+  version "1.20.2"
+  sha256 "917085e003fe358fcfd5f648a143e57cdfdb232b85aea5f098e62a9936bc3ced"
 
   url "https://github.com/nyshk97/todo-app/releases/download/v#{version}/TodoMac.zip"
   name "TodoMac"
